@@ -1,4 +1,4 @@
-\chapter{Massive Neutrinos}
+\chapter{Massive Neutrinos}\label{chap:nu}
 
 The electron neutrino was first hypothesized, although under a different name,
 by W. Pauli in 1930 in order to save the energy conservation law in $\beta$
@@ -343,7 +343,7 @@ has a maximum) for
 \begin{align}
   E_0 = E_G^\frac{1}{3} \qty(\frac{\kB T}{2})^\frac{2}{3}
   \quad\text{with}\quad
-  -f(E_0) = \frac{3E0}{\kB T} = 3 \qty(\frac{E_G}{4\kB T})^\frac{1}{3} \coloneqq \tau.
+  -f_G(E_0) = \frac{3E0}{\kB T} = 3 \qty(\frac{E_G}{4\kB T})^\frac{1}{3} \coloneqq \tau.
 \end{align}
 We note that $E_0 \approx 6.5$~keV, and therefore $\tau \approx 13$, for a two-proton reaction.
 Under the assumption that the astrophysical factor does not vary significantly within
@@ -379,7 +379,7 @@ turns out to be $3.7$~keV, so that the left integration extreme is about
 $2\sigma$ away from the mean, and we are not very far off if we perform the integration
 over the entire real axis, which now can be done analytically and amounts to
 \begin{align*}
-  \int_{=-\infty}^\infty e^{f_G(E)} \diff{E} = \sqrt{\pi} e^{-\tau} \frac{2E_0}{\sqrt{\tau}}.
+  \int_{-\infty}^\infty e^{f_G(E)} \diff{E} = \sqrt{\pi} e^{-\tau} \frac{2E_0}{\sqrt{\tau}}.
 \end{align*}
 This all said, we have an expression for our reaction rate in the form\sidenote{The
 relevant scalings here, are $\tau \propto T^{-\frac{1}{3}}$, and
@@ -576,7 +576,7 @@ oscillations in matter.
 If you talk to your fellow quantum field theorist, they will give you the standard
 lecture about the how neutrinos interact with matter via the weak force, exchanging
 a $W$ or a $Z$ vector boson, as illustrated in figure~\ref{fig:nu_feynman}.
-Of you are proficient in the art of Feynman diagrams, you are all set.
+If you are proficient in the art of Feynman diagrams, you are all set.
 
 \begin{marginfigure}
   \begin{tikzpicture}
@@ -611,11 +611,11 @@ $$
 This is a good approximation at low energy ($E_\nu \ll m_{W,Z}$), and since all the
 neutrinos we shall be dealing with \emph{are} low-energy, this is all we need. We
 shall still need to bring into the mix the vector bosons to keep track of when neutral-
-and charged-current interactions are involved, but as fas as the cross section goes,
+and charged-current interactions are involved, but as far as the cross section goes,
 the Fermi approximation is good enough for us.
 
 
-Now, of you accept this simple picture, you are left with no choice as to how you
+Now, if you accept this simple picture, you are left with no choice as to how you
 would write the neutrino scattering cross section: you have a factor $G_F$ at the
 vertex, which becomes $G_F^2$ when you calculate the amplitude squared, and
 dimensionally this counts as $E^{-4}$. The only other energy scale in the problem
@@ -980,7 +980,7 @@ are agnostic about the flavors involved in the oscillation, as in vacuum there i
 nothing special about $\nu_e$, $\nu_\mu$, or $\nu_\tau$. As we shall see, when discussing
 oscillation in matter, all of a sudden $\nu_e$ becomes very special, and in the next
 section we shall amend notation to reflect this fact.}
-and $\nu_2$ are the mass eigenstates (with eigenvalues $m_1$ and $m_2$), we shall assume
+$\nu_1$ and $\nu_2$ are the mass eigenstates (with eigenvalues $m_1$ and $m_2$), we shall assume
 that a unitary transformation exists connecting the two representations\sidenote{Be
 advised you will find many instances in the literature where the transformation is
 written in the opposite way, i.e., with $U$ and $U^{-1}$ interchanged.}
@@ -1115,7 +1115,7 @@ neutrinos are massive.}, and \emph{the two masses must be different}.
 
 It is also worth noting that, while $\Delta m^2$ can be positive or negative,
 since~\eqref{eq:nu_two_flavor_osc_prob} is even, the oscillation probability is
-rigorously the same if the change the sign of $\Delta m^2$: \emph{interferometric
+rigorously the same if we change the sign of $\Delta m^2$: \emph{interferometric
 experiments are only sensitive to the absolute value of the difference of squared
 masses but cannot resolve the mass hierarchy}. We shall come back to this in a
 second.
@@ -1396,7 +1396,7 @@ $\zeta$ at the center of the Sun is 1 at $\sim 3$~MeV, 2 at $\sim 6$~MeV, and
 4 at $\sim 12$~MeV, which is more or less at the upper bound of the neutrino
 energies that we get.}.
 
-More fan facts about~\eqref{eq:matter_deltam_theta}. If $\sin 2\theta = 0$, then
+More fun facts about~\eqref{eq:matter_deltam_theta}. If $\sin 2\theta = 0$, then
 $\sin 2\tilde{\theta} = 0$ no matter what $C(\zeta)$ amounts to: for oscillations
 to happen in matter, the mixing angle in vacuum must be non-trivial.
 When that is not the case, it is easy to see that
@@ -1464,7 +1464,7 @@ $C(\zeta) = (1 - \zeta)$, and the two mass eigenvalues read
 as illustrated in figure~\ref{fig:msw_conversion}. An electron neutrino (which is also
 the $\nu_1$ mass eigenstate) created close to the center of the Sun with an energy
 above the resonance energy, while propagating toward regions of comparatively lower
-density, sees it effective mass gradually decreasing, until it reaches the resonance
+density, sees its effective mass gradually decreasing, until it reaches the resonance
 condition. At this point it is converted to a muon neutrino, which also happens to
 be the mass eigenstate $\nu_2$, after which the electron density is no longer high
 enough to support matter oscillations, and nothing else happens. The narration goes on
@@ -1577,7 +1577,7 @@ scattering reaction, mediated by neutral current
 sensitive to all neutrino flavors with a threshold of 2.2~MeV. In this case we have
 a neutron in the final state, that can be detected directly or via neutron capture
 by either the deuton itself---followed by the emission of a characteristic $\gamma$
-ray of 6.25~MeV---or by some some additive, e.g., NaCl, with the emission of a
+ray of 6.25~MeV---or by mixing some additive, e.g., NaCl, with the emission of a
 $\gamma$ of 8.6~MeV.
 
 Located 2100~m underground in Ontario, Canada, the Sudbury Neutrino Observatory (SNO),
@@ -1717,7 +1717,7 @@ much shorter.
   the detection site as a function of the cosine director with respect to the local
   zenith. The plot assumes an average altitude $h = 15$~km for the
   neutrino creation and a detector $2.5$~km underground.}
-  \label{fig:atmospheric_nu_sketch}
+  %\label{fig:atmospheric_nu_sketch}
 \end{marginfigure}
 
 Atmospheric neutrinos are created in the high atmosphere and, since a typical detector
@@ -1820,18 +1820,18 @@ parametrization being
   \begin{pmatrix}
     1 & 0 & 0\\
     0 & c_{23} & s_{23}\\
-    0 & -s_{23} & c_23 \\
+    0 & -s_{23} & c_{23} \\
   \end{pmatrix}
   }^\text{atmospheric}
   \begin{pmatrix}
     c_{13} & 0 & s_{13} e^{-i\delta_\text{CP}}\\
     0 & 1 & 0\\
-    -s_{13} e^{i\delta_\text{CP}} & 0 & c_13\\
+    -s_{13} e^{i\delta_\text{CP}} & 0 & c_{13}\\
   \end{pmatrix}
   \overbrace{
   \begin{pmatrix}
     c_{12} & s_{12} & 0\\
-    -s_{12} & c_12 & 0\\
+    -s_{12} & c_{12} & 0\\
     0 & 0 & 1\\
   \end{pmatrix}
   }^\text{solar},
@@ -2072,7 +2072,7 @@ ejecta) and this was of the order of $10^{51}$~erg. Interestingly, this is rough
 representative of the other types of supernov\ae, which brings us to the first important
 point: \emph{in core-collapsed supernov\ae, less than 1\% of the overall energy budget
 goes into visible energy---kinetic energy of the ejecta or light.} The remaining 99\%
-must be released in some other form of neutrinos, and we shall see in a moment that
+must be released in some other form of energy, and we shall see in a moment that
 this form is neutrinos.
 
 Let us try and work our way through the relevant orders of magnitude. If we assume that
