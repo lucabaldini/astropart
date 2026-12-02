@@ -198,7 +198,7 @@ same index name for different sums when expanding the tranformation under Einste
 comvention.}
 \begin{align*}
   V^{\mu'} W_{\mu'} & =
-  \overbrace{\pdv{x^{\mu'}}{x^\nu} V^\nu \pdv{x^\lambda}{x^{\mu'}} V_\lambda}^{\text{transformation rules}} =
+  \overbrace{\pdv{x^{\mu'}}{x^\nu} V^\nu \pdv{x^\lambda}{x^{\mu'}} W_\lambda}^{\text{transformation rules}} =
   \overbrace{\pdv{x^\lambda}{x^{\mu'}} \pdv{x^{\mu'}}{x^\nu} V^\nu W_\lambda}^{\text{distributive property}} =
   \overbrace{\pdv{x^\lambda}{x^\nu} V^\nu W_\lambda}^{\text{chain rule}} =\\
   & = \delta^\lambda_\nu V^\nu W_\lambda = V^\nu W_\nu.
@@ -302,7 +302,7 @@ inverse of the Minkowski metric is identical to the metric itself
 in the general case the inverse metric can be fundamentally different, as we shall
 see in several examples.}
 \begin{align}
-  g^{\mu\nu} g_{\nu\sigma} = g_{\sigma\lambda}g^{\lambda\mu} = \delta^\mu_\nu.
+  g^{\mu\nu} g_{\nu\sigma} = g_{\sigma\lambda}g^{\lambda\mu} = \delta^\mu_\sigma.
 \end{align}
 
 As we have said, the metric (in its two forms) can be used to raise and lower
@@ -424,7 +424,7 @@ which explains why the cylinder is flat: the radius of curvature in the plane co
 the axis of the cylinder is infinite. This is also consistent with the notion that
 a 2-sphere has a constant positive curvature $k = \nicefrac{1}{R^2}$ and that a
 saddle has a negative curvature in the central part, where the two curvature radii
-have opposite sign. In any event, whatever geneal definition of curvature we may
+have opposite sign. In any event, whatever general definition of curvature we may
 come up with, it will need to conform to these basic behavior we have introduced
 at an intuitive level.
 
@@ -1477,7 +1477,7 @@ not correspond to a radial distance on the surface of the sphere}\sidenote{We co
 in fact have used a coordinate $\chi = R\theta$ along the surface of the sphere,
 and the line element would have read
 \begin{align*}
-  d\sigma^2 = d\chi^2 + R^2 \sin^2\left(\frac{\chi}{R}\right) d\phi^2 =
+  d\sigma^2 = d\chi^2 + R^2 \sin^2\left(\frac{\chi}{R}\right) d\phi^2.
 \end{align*}}.
 It is no surprise that the distance of a point on the sphere from the north pole,
 calculated integrating our metric at constant $\phi$, reads instead\sidenote{Keep in
@@ -1578,7 +1578,7 @@ the same thing as the \emph{comoving distance} from the origin. Noting that the
 infinitesimal interval at constant $\theta$ and $\phi$ (for symmetry reasons there
 is no reasons for the angular coordinates to change along the way)
 \begin{align*}
-  \dss = -c^2 dt^2 + a(t) \frac{dr^2}{1 - kr^2} = 0
+  \dss = -c^2 dt^2 + a^2(t) \frac{dr^2}{1 - kr^2} = 0
 \end{align*}
 is null, we can in fact recast the comoving distance between two given points in the
 form
@@ -1619,13 +1619,13 @@ Christoffel symbols spelled out in naturale units, i.e., with $c = 1$.}
 the non-zero components of the Ricci tensor
 \begin{align*}
   \ricci{00} &= -3\frac{\ddot{a}}{a}\\
-  \ricci{11} &= \frac{a\ddot{a} + 2\ddot{a}^2 + 2k}{1 - kr^2}\\
-  \ricci{22} &= r^2(a\ddot{a} + 2\ddot{a}^2 + 2k)\\
+  \ricci{11} &= \frac{a\ddot{a} + 2\dot{a}^2 + 2kc^2}{c^2(1 - kr^2)}\\
+  \ricci{22} &= \frac{r^2(a\ddot{a} + 2\dot{a}^2 + 2kc^2)}{c^2}\\
   \ricci{33} &= \ricci{22}\sin^2\theta,
 \end{align*}
 and the Ricci scalar
 \begin{align*}
-  R = 6\frac{a\ddot{a} + \ddot{a}^2 + k}{a^2}.
+  R = \frac{6}{c^2}\frac{a\ddot{a} + \dot{a}^2 + kc^2}{a^2}.
 \end{align*}
 (We won't go into the details of the calculations, which are very tedious, and stick
 to the results, which we shall use to derive the Friedman-Lemaitre equations.) Note
@@ -1636,7 +1636,7 @@ the explicit indication of the $a(t)$ time dependence throughout.
 
 \subsection{Redshift revisited}
 
-First thing first, let's review our interpretation of the cosmological redshift in
+First things first, let's review our interpretation of the cosmological redshift in
 light of the metric of the spacetime we have just derived. Let us assume for a second
 that we are sitting in the origin of the coordinate systems and we are looking at a
 distant galaxy placed at co-moving coordinates $(r,~\theta,~\phi)$, shining light
@@ -1767,7 +1767,7 @@ which can be readily integrating, yielding
   \quad \text{or} \quad
   \begin{cases}
     \edensity_m \propto a^{-3} & \quad \text{matter (non relativistic)}\\
-    \edensity_r \propto a^{-4} & \quad \text{radiation (ultrarelativistic}\\
+    \edensity_r \propto a^{-4} & \quad \text{radiation (ultrarelativistic)}\\
     \edensity_\Lambda = \text{const.} & \quad \text{cosmological constant}.
   \end{cases}
 \end{align*}
@@ -1781,7 +1781,7 @@ right away that:
   and so does the product of the number density times the volume ($n a^3$)---but in
   this case the energy density $\edensity = n mc^2$ is proportional to the number
   density itself;
-  \item for photons, or more generally ultrarelativistic particles we have the additional
+  \item for photons, or more generally ultrarelativistic particles, we have the additional
   effect of the redshift---that is, they loose energy while they dilute---which brings
   the dependence of the energy density as $a^{-4}$ (note the argument is not completely
   trivial, as photons are created and destructed all the time, and we are implicitly
@@ -1876,7 +1876,7 @@ which, dividing both hands by the scale factor at the current time $a_0$ becomes
   \frac{a(t)}{a_0} \approx 1 + \frac{\dot{a}(t_0)}{a_0} (t - t_0) +
   \frac{1}{2}\frac{\ddot{a}(t_0)}{a_0} (t - t_0)^2.
 \end{align*}
-In the liner term of this expression we recognize the Hubble parameter
+In the linear term of this expression we recognize the Hubble parameter
 \begin{align*}
   H = \frac{\dot{a}}{a}\quad\text{(Hubble parameter)}
 \end{align*}
@@ -2050,7 +2050,7 @@ the current time.}
   %\edensity_\Lambda(t) \right] - \frac{kc^2}{a^2(t)}.
 \end{align*}
 The energy density is best measured in terms of the critical density $\edensity_c$
-we have encountered in section~\ref{sec:hubble}, i.e., as what is generally
+we have encountered in section~\ref{sec:hubble_law}, i.e., as what is generally
 known as the density parameter $\Omega$
 \begin{align}
   \Omega(t) = \frac{\edensity(t)}{\edensity_c(t)} \quad\text{with}\quad
@@ -2169,7 +2169,7 @@ the reader might find the details in~\cite{2001_carrol} but the result is the
 solid line\sidenote{The separation line looks awfully close to the line $\Omegalamzero = 0$
 but in fact this is only true for $\Omegamatzero \le 1$. For $\Omegamatzero > 1$
 it departs slightly from the horizontal toward positive values of $\Omegalamzero$.
-It is also worth noting that for $\Omegamatzero = 0$ the universe expands forever
+It is also worth noting that for $\Omegalamzero = 0$ the universe expands forever
 if $\Omegamatzero > 1$ and re-collapses if $\Omegamatzero < 1$, which made it into
 mainstream popular cosmology as a general truth, where in fact reality is much more
 complex.} in figure~\ref{fig:cosmo_map}, dividing the universe that expand forever
@@ -2207,7 +2207,7 @@ where
     \Omegakzero (1 + z)^2 + \Omegalamzero}
 \end{align}
 Note this expresses the Hubble parameter for a source at redshift $z$ in terms
-of the density parameters of the universe \emph{measured today} (and teh Hubble
+of the density parameters of the universe \emph{measured today} (and the Hubble
 constant, of course).
 
 What might sound intuitive, and we want now to express in a quantitative fashion, is
@@ -2237,7 +2237,7 @@ which yields
 
 \todo{Put the lookback time first, and clarify if this is general or assumes a flat space.}
 This can be used in a number of ways. For one thing, we can derive an explicit
-expression for for the comoving distance $\chi$ to a source at redshift $z$ in terms
+expression for the comoving distance $\chi$ to a source at redshift $z$ in terms
 of an integral over the redshift
 \begin{align}\label{eq:comoving_distance_z}
   \chi(z) = c  \int_t^{t_0} \frac{dt'}{a(t')} =
@@ -2246,7 +2246,7 @@ of an integral over the redshift
 \end{align}\label{eq:proper_distance_z}
 from which we get the proper distance $d_p$ for free
 \begin{align}
-  d_p(z) = c a(z) \chi(z) = \frac{c}{H_0 (1 + z)} \int_0^z \frac{dz'}{E(z')}.
+  d_p(z) = a(z) \chi(z) = \frac{c}{H_0 (1 + z)} \int_0^z \frac{dz'}{E(z')}.
 \end{align}
 
 We can also calculate the \emph{lookback time}, or the difference between the
@@ -2341,7 +2341,7 @@ By plugging this into the original integral the luminosity distance becomes
 \end{align}
 This looks somewhat similar to the original Hubble law, except that we now have an
 extra quadratic term, and we can use this constraint not only $H_0$, but also the
-particular combination of the density parameters going into $q0$. More on this in
+particular combination of the density parameters going into $q_0$. More on this in
 a second.
 
 
@@ -2481,13 +2481,13 @@ as a framework to intepret the available data.
     Age of the universe & 13.79~Gyr\\
     \hline
   \end{tabular}
-  \label{tab:cosmo_parameters}
   \caption{Values of the relevant parameters in the benchmark cosmological
   model described in~\cite{2020A&A...641A...6P} and available as
   \texttt{Planck18} in the \texttt{astropy.cosmology} Python package. None this
   particular model assumes two massless neutrinos and a third neutrino with a mass
   of 0.06~eV, which qualifies as matter (as opposed to radiation) at the current
   time.}
+  \label{tab:cosmo_parameters}
 \end{table}
 
 If you fire up the \texttt{astropy.cosmology} Python module, the latest cosmological
@@ -2546,8 +2546,8 @@ of the CMB are not in thermal equilibrium with the other thing that we know\side
 one thing, stars and galaxies are not at 2.7~$^\circ$K, but even turning our eyes away
 from such local inhomogeneities, the energy spectrum of the high-energy cosmic rays
 permeating the intergalactic space is all but thermal, and the resisual interactions
-(causing, e.g., the GZK cutoff are completely irrelevant from the standpoint of the
-energy budget of the universe).}, but the fact that their momentum distribution is
+causing, e.g., the GZK cutoff are completely irrelevant from the standpoint of the
+energy budget of the universe.}, but the fact that their momentum distribution is
 described by a blackbody to an astounding level of accuracy is a clear indication that they
 once were in thermal equilibrium. And since for $a \rightarrow 0$ the density of the
 fluid universe diverges, it is reasonable to assume that, early enough all the components
@@ -2614,7 +2614,7 @@ be identical to that of the positrons, and the chemical potential would be zero
 for both\sidenote{Of course this cannot be entirely true, because in an expanding
 universe where photons are cooled by the resdhift effect, when their temperature
 drops below the electron mass, the reaction would only proceed in the forward
-direction and all the elctrons and positrons would annihilate, leaving a universe
+direction and all the electrons and positrons would annihilate, leaving a universe
 filled with radiation and with no matter. This is clearly not what we observe today.}.
 And yet we have all the ingredients to calculate the ratio $\eta_{b,0}$ between the number of
 baryons and the number of photons that we observe today---the latter derives straight
@@ -2909,7 +2909,7 @@ that this is not quite exact, but good enough!}
 \end{align*}
 As the temperature decreases, all the standard model particles became non relativistic
 (the heavier first) and stopped contributing to the energy budget. Around 150~MeV a
-second phase transition took place where quarks geot confined within the bound systems
+second phase transition took place where quarks get confined within the bound systems
 that we call baryons and mesons----interestingly enough, at this temperature basically
 all of them were already non relativistic, except for the $\pi$ mesons, who got a short
 glimpse of glory before becoming non relativistic themselves. And, by the way, this
@@ -3027,7 +3027,7 @@ By putting all together we get
   \quad \text{while} \quad
   H \propto T^2,
 \end{align*}
-i.e., we ar exactly in the situation where, as the universe cools down, the interaction
+i.e., we are exactly in the situation where, as the universe cools down, the interaction
 rate decrease much faster than the Hubble parameter, and there will be a moment
 where the two are equal to each other\todo{Add a cartoon!}.
 As it turns out, neutrinos decouple at a temperature of $\sim 0.8$~MeV, which
@@ -3060,7 +3060,7 @@ photons in the current universe are decoupled.)
 
 
 
-\subsection{The cosmic neutrino background}
+\subsection{The cosmic neutrino background}\label{sec:neutrino_background}
 
 If we now wait a little bit longer, the temperature of the universe keeps dropping
 down, and when it falls below the electron mass $m_e$, another amusing thing happens:
@@ -3088,7 +3088,7 @@ are the photons, and $\geff = 2$. It follows that
 
 As it is written, this expression is not particularly useful, as it compares two
 quantities at different times\sidenote{Now we remember that the process is not
-instantaneous, and we are really comparing two situations, where the electons are
+instantaneous, and we are really comparing two situations, where the electrons are
 ultra-relativistic or non relativistics, that happen and different times, and therefore
 at different scale factors.}, but if we recall that, after the decoupling the
 quantity $aT$ for neutrinos remains constant, we have that, at any moment after
@@ -3191,7 +3191,7 @@ number is conserved
 \begin{align*}
   n_B a^3 = \text{const}.
 \end{align*}
-One the other hand, once the electrons become non-relativistic, the same thing holds
+On the other hand, once the electrons become non-relativistic, the same thing holds
 for photons
 \begin{align*}
   n_\gamma a^3 = \text{const},
@@ -3236,17 +3236,17 @@ Before the decoupling of the weak force, at $T \gg 1$~MeV, baryons interact with
 neutrinos via a number of reactions, including
 \begin{align*}
   \nu_e + n \leftrightharpoons p + e^- \quad\text{and}\quad
-  \bar{\nu_e} + p \leftrightharpoons n + e^+,
+  \bar{\nu}_e + p \leftrightharpoons n + e^+,
 \end{align*}
 in addition to the well known beta decay of the neutron and its inverse reaction,
 which are also in chemical equilibrium
 \begin{align*}
-  n \leftrightharpoons p + e^- + \bar{\nu_e}.
+  n \leftrightharpoons p + e^- + \bar{\nu}_e.
 \end{align*}
 
 As long as the corresponding interaction rates are large enough, the equilibrium
 between the different species is guaranteed, and the corresponding number
-distributions are those that we calculated in section~\ref{sec}. The ratio of the
+distributions are those that we calculated in section~\ref{sec:maxwel_boltzmann_dist}. The ratio of the
 number densities of neutrons and protons reads\sidenote{Note as a zero-order
 approximation we can assume $m_n = m_p$ in the ratio, but it is very important to
 keep the factor $(m_n - m_p)c^2 = Q_n \approx 1.29$~MeV in the exponent.}
@@ -3271,7 +3271,7 @@ decoupling the ratio of number densities reads
 \begin{align*}
   \frac{n_n}{n_p} \approx \exp\left(-\frac{1.29}{0.8}\right) \approx 0.2,
 \end{align*}
-i.e., there is about one neutron every 5 protons. If you think about, this is nothing
+i.e., there is about one neutron every 5 protons. If you think about it, this is nothing
 short of scary: neutrons only have about 15~minutes to do something before they
 disappear forever---and the universe would be very different from the one we happen
 to live in if they did.
@@ -3403,7 +3403,7 @@ Now, we might be tempted to attack the photon decoupling in the same way we did 
 the neutrinos---the situation does not look too dissimilar, as the interaction rate
 now only depends on the electron number density, which scales as $n_e \propto a^{-3}$,
 (or, since $T \propto a^{-1}$, as $n_e \propto T^3$), while the Hubble parameter
-scales as $H \propto t^3$. In fact it is not too difficult to realize that we have a
+scales as $H \propto T^3$. In fact it is not too difficult to realize that we have a
 slight problem. If we were to proceed exactly like before, by plugging in the numbers
 we would end up with an estimate for the temperature at the photon decoupling of
 just $\sim 110$~K, corresponding to a redshift $z \sim 38$---photons would have remained
